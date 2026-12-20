@@ -1,0 +1,8 @@
+{
+  "latest": "0.1.5",
+  "released_at": "2026-12-19",
+  "notes": "0.1.5: fixes the Tigr systemd CLI invocation, uses system-auth on port 3 with automatic pthread shards, compiler 0.2.36, DaoMaiUI 0.3.25, and verified bootable ISO.",
+  "asset_pattern": "*.zip",
+  "iso_asset_pattern": "*.iso",
+  "iso_sha256_asset_pattern": "*.iso.sha256"
+}
