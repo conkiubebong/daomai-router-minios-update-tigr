@@ -2,6 +2,11 @@
   "latest": "0.1.5",
   "released_at": "2026-12-19",
   "notes": "0.1.5: fixes the Tigr systemd CLI invocation, uses system-auth on port 3 with automatic pthread shards, compiler 0.2.36, DaoMaiUI 0.3.25, and verified bootable ISO.",
+  "release_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/tag/v0.1.5",
+  "zip_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.5/daomai-router-tigr-v0.1.5.zip",
+  "zip_sha256": "cdfef7b88267a0566afcd927f0453c44dd5a26e5127b6dc09bd308c9dca9c748",
+  "iso_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.5/daomaios_0.1.5.iso",
+  "iso_sha256": "4ea0d754dec9beea71612cd81463ac16b49e6f44b35b5c615e6815f075561b5c",
   "asset_pattern": "*.zip",
   "iso_asset_pattern": "*.iso",
   "iso_sha256_asset_pattern": "*.iso.sha256"
