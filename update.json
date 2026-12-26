@@ -1,12 +1,12 @@
 {
   "latest": "0.1.6",
   "released_at": "2026-12-26",
-  "notes": "0.1.6: signed update ZIP (no ISO). Mobile proxy rotation, proxy auto-stop/auto-assign, tc shaping, faster proxy relay, PPPoE save and NAT loopback fixes. Images built from 0.1.5 ISO cannot install it from the web.",
+  "notes": "0.1.6: ISO and signed update ZIP. Mobile proxy rotation, proxy auto-stop/auto-assign, tc shaping, faster proxy relay, PPPoE save and NAT loopback fixes. Routers on the 0.1.5 ISO must be reinstalled from the 0.1.6 ISO.",
   "release_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/tag/v0.1.6",
   "zip_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.6/daomai-router-tigr-v0.1.6.zip",
   "zip_sha256": "daf191f12ef301e1c3dc0d2987322f9385502d313186ea2ebf8d9a851abdbd2e",
-  "iso_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.5/daomaios_0.1.5.iso",
-  "iso_sha256": "4ea0d754dec9beea71612cd81463ac16b49e6f44b35b5c615e6815f075561b5c",
+  "iso_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.6/daomaios_0.1.6.iso",
+  "iso_sha256": "41bfb92f782df1d0f18f5698f50d15c1217fe21b0bac8a4baef8562824ec24f6",
   "asset_pattern": "*.zip",
   "iso_asset_pattern": "*.iso",
   "iso_sha256_asset_pattern": "*.iso.sha256"

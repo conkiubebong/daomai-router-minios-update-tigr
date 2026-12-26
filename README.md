@@ -15,18 +15,21 @@ URL checkout private hoặc đường dẫn máy phát triển vào metadata ph�
 
 ## Bản Tigr 0.1.6
 
-**Chỉ có ZIP cập nhật có chữ ký, không kèm ISO. Chưa thử trên router thật.**
+**ISO `daomaios_0.1.6.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
 
 - Đổi proxy trên trang mobile và trang admin, áp proxy xuống mạng.
 - Tự dừng proxy, tự gán proxy, kiểm tra sức khoẻ định kỳ, giới hạn tốc độ (tc).
 - Chuyển tiếp proxy nhanh hơn (tigr_net v0.3.15).
 - Sửa lỗi "pppoe account name already exists" do bản ghi ẩn.
 - Sửa lỗi máy trong LAN không dùng được cổng proxy NAT của phiên PPPoE.
-- ZIP giải nén đúng cấu trúc thư mục trên Linux (bản 0.1.5 ghi đường dẫn bằng dấu `\`).
+- ISO nhúng khoá công khai `router-update.keys`, nên nhận được ZIP cập nhật có chữ ký qua web.
 
 ### Cài đặt
 
-Router cài từ ISO 0.1.5 **không cập nhật được lên bản này qua web**: ISO đó chưa có trình cập nhật có chữ ký. Muốn dùng ZIP này, image phải được dựng với khoá công khai `router-update.keys` đính kèm (`TIGR_ROUTER_UPDATE_KEYS=router-update.keys` khi chạy `build-daomai-livebuild-iso-tigr.sh`).
+- Router đang chạy ISO 0.1.5 cần cài lại bằng ISO 0.1.6 (0.1.5 không có trình cập nhật có chữ ký). File ZIP 0.1.6 không dùng để cập nhật lên chính bản 0.1.6.
+- Đăng nhập lần đầu `daomai` / `daomai`. **Đổi mật khẩu ngay.**
+
+SHA-256 của ISO: `41bfb92f782df1d0f18f5698f50d15c1217fe21b0bac8a4baef8562824ec24f6`
 
 ## Bản Tigr 0.1.5
 
