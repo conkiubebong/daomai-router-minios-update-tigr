@@ -1,5 +1,20 @@
 # Changelog
 
+## Tigr v0.1.6 - 2026-12-26
+
+**Chỉ có ZIP cập nhật có chữ ký, không kèm ISO. Chưa thử trên router thật.**
+
+- Đổi proxy trên trang mobile và trang admin, áp proxy xuống mạng.
+- Tự dừng proxy, tự gán proxy, kiểm tra sức khoẻ định kỳ, giới hạn tốc độ (tc).
+- Chuyển tiếp proxy nhanh hơn (tigr_net v0.3.15).
+- Sửa lỗi "pppoe account name already exists" do bản ghi ẩn.
+- Sửa lỗi máy trong LAN không dùng được cổng proxy NAT của phiên PPPoE.
+- ZIP giải nén đúng cấu trúc thư mục trên Linux (bản 0.1.5 ghi đường dẫn bằng dấu `\`).
+
+### Cài đặt
+
+Router cài từ ISO 0.1.5 **không cập nhật được lên bản này qua web**: ISO đó chưa có trình cập nhật có chữ ký. Muốn dùng ZIP này, image phải được dựng với khoá công khai `router-update.keys` đính kèm (`TIGR_ROUTER_UPDATE_KEYS=router-update.keys` khi chạy `build-daomai-livebuild-iso-tigr.sh`).
+
 ## v0.4.234 - 2026-12-16
 
 Import lease MikroTik trực tiếp trong tab Clients, có xem trước và xử lý xung đột.

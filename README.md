@@ -13,6 +13,21 @@ Quy tắc kênh: mã nguồn và log nội bộ nằm ở repo Tigr private; rou
 trỏ tới artifact, checksum và `update.json` công khai trong repo này. Không đưa
 URL checkout private hoặc đường dẫn máy phát triển vào metadata phát hành.
 
+## Bản Tigr 0.1.6
+
+**Chỉ có ZIP cập nhật có chữ ký, không kèm ISO. Chưa thử trên router thật.**
+
+- Đổi proxy trên trang mobile và trang admin, áp proxy xuống mạng.
+- Tự dừng proxy, tự gán proxy, kiểm tra sức khoẻ định kỳ, giới hạn tốc độ (tc).
+- Chuyển tiếp proxy nhanh hơn (tigr_net v0.3.15).
+- Sửa lỗi "pppoe account name already exists" do bản ghi ẩn.
+- Sửa lỗi máy trong LAN không dùng được cổng proxy NAT của phiên PPPoE.
+- ZIP giải nén đúng cấu trúc thư mục trên Linux (bản 0.1.5 ghi đường dẫn bằng dấu `\`).
+
+### Cài đặt
+
+Router cài từ ISO 0.1.5 **không cập nhật được lên bản này qua web**: ISO đó chưa có trình cập nhật có chữ ký. Muốn dùng ZIP này, image phải được dựng với khoá công khai `router-update.keys` đính kèm (`TIGR_ROUTER_UPDATE_KEYS=router-update.keys` khi chạy `build-daomai-livebuild-iso-tigr.sh`).
+
 ## Bản Tigr 0.1.5
 
 - DaoMai compiler `0.2.36` và DaoMaiUI `0.3.25`.
