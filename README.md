@@ -13,6 +13,15 @@ Quy tắc kênh: mã nguồn và log nội bộ nằm ở repo Tigr private; rou
 trỏ tới artifact, checksum và `update.json` công khai trong repo này. Không đưa
 URL checkout private hoặc đường dẫn máy phát triển vào metadata phát hành.
 
+## Bản Tigr 0.1.8
+
+**ISO `daomaios_0.1.8.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
+
+- **Tab Logs:** xem IP nào đang truy cập trang quản trị và số lần đăng nhập sai; chặn hoặc bỏ chặn IP (IP bị chặn không vào được router).
+- **Chống ngập kết nối** bật sẵn: tối đa 100 kết nối mới mỗi giây cho một IP vào các cổng quản trị. Tắt được trong tab Logs.
+- Danh sách chặn và giới hạn kết nối chỉ có hiệu lực khi **áp dụng mạng** đang bật (`tigr_network_apply_enabled`); nếu đang tắt, tab Logs sẽ ghi rõ là firewall chưa đổi.
+- 0.1.7 cập nhật được bằng ZIP.
+
 ## Bản Tigr 0.1.7
 
 **ISO `daomaios_0.1.7.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
