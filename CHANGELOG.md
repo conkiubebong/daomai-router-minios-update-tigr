@@ -1,5 +1,15 @@
 # Changelog
 
+## Tigr v0.1.9 - 2026-12-27
+
+**ISO `daomaios_0.1.9.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
+
+- **Kiểm tra cập nhật online** trong tab Thông tin: xem bản mới, tải về và cài ngay trên router. Gói tải qua HTTPS, đối chiếu SHA-256 và kiểm chữ ký trước khi lưu.
+- **Nút Khởi động lại router** hoạt động (trước đây báo lỗi). Bản mới chạy sau khi khởi động lại.
+- Ẩn các nút ghi ISO mà bản Tigr chưa hỗ trợ.
+- **Router 0.1.8 trở về trước:** nâng lên 0.1.9 một lần bằng cách tải ZIP lên trong tab Thông tin, rồi rút điện hoặc khởi động lại máy. Từ 0.1.9 trở đi cập nhật online được.
+- Không có tự động cập nhật.
+
 ## Tigr v0.1.8 - 2026-12-27
 
 **ISO `daomaios_0.1.8.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
