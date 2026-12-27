@@ -13,6 +13,41 @@ Quy tắc kênh: mã nguồn và log nội bộ nằm ở repo Tigr private; rou
 trỏ tới artifact, checksum và `update.json` công khai trong repo này. Không đưa
 URL checkout private hoặc đường dẫn máy phát triển vào metadata phát hành.
 
+## Bản Tigr 0.1.7
+
+**ISO `daomaios_0.1.7.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
+
+Nên cập nhật: bản này sửa các lỗi rò RAM khiến agent phình bộ nhớ dần.
+
+### Sửa lỗi
+
+- **Rò RAM ở hầu hết yêu cầu:** mỗi truy vấn cơ sở dữ liệu giữ lại một phần bộ nhớ (tigr_sqlite v0.2.6).
+- **Rò RAM khi làm mới danh sách client:** với 20.000 client, mỗi lần làm mới mất khoảng 3 MB.
+- Chuyển đường ra dự phòng (load balancing) không còn chậm dần khi có nhiều client; tăng giới hạn neighbour của mạng LAN.
+- Khôi phục được bản backup cũ thiếu các bảng của agent.
+- Xem trước DHCP và tạo proxy hàng loạt không còn bị cắt ở dữ liệu trên 1 MiB.
+
+### Thay đổi
+
+- Tối đa **65.536 IP tĩnh** (trước là 20.000). Với vài chục nghìn IP tĩnh, mỗi lần áp cấu hình mất hàng chục giây và DHCP/DNS tạm ngưng trong lúc đó.
+- Danh sách client trên 2.000 máy được **phân trang**, mở và chuyển trang nhanh hơn nhiều. Tìm kiếm, lọc và thao tác hàng loạt vẫn tải toàn bộ danh sách.
+- Cập nhật module: tigr_proxy v0.3.4, tigr_fs v0.2.6, tigr_daomaiui v0.4.4.
+
+### Hạn chế đã biết
+
+- Nhiều yêu cầu tải danh sách lớn bị huỷ liên tiếp làm agent bận và tốn RAM tạm thời (thử 200 lần với 5.000 client: tối đa khoảng 1,4 GB, tự hồi phục sau khoảng 80 giây).
+- Còn rò nhỏ khi mở tab Modules, đọc thông tin hệ thống và thêm/sửa/xoá client (dưới 1 KB mỗi lần).
+
+### Cài đặt
+
+- Router đang chạy 0.1.6: nạp file ZIP ở tab Thông tin.
+- Router đang chạy 0.1.5 trở xuống: cài lại bằng ISO.
+- Cài mới, đăng nhập lần đầu `daomai` / `daomai`. **Đổi mật khẩu ngay.**
+
+SHA-256 ZIP: `553eedb4d0e06dfce75bec8dc93cd50b1db96075fcaebc426319384996be697d`
+
+SHA-256 ISO: `93ef83061170be0f46b01604844dc9f8ef3e665e8fa0bb9b447fbe2e12cd2eb1`
+
 ## Bản Tigr 0.1.6
 
 **ISO `daomaios_0.1.6.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
