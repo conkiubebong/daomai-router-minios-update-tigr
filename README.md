@@ -13,6 +13,17 @@ Quy tắc kênh: mã nguồn và log nội bộ nằm ở repo Tigr private; rou
 trỏ tới artifact, checksum và `update.json` công khai trong repo này. Không đưa
 URL checkout private hoặc đường dẫn máy phát triển vào metadata phát hành.
 
+## Bản Tigr 0.1.12
+
+**ISO `daomaios_0.1.12.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
+
+- Build bằng trình biên dịch DaoMai 0.2.56, sửa nhiều lỗi rò bộ nhớ và một số lỗi crash của trình biên dịch.
+- Không có thay đổi tính năng.
+- Đã kiểm tra: toàn bộ test, đo RAM agent dưới tải (đứng yên), nâng cấp từ 0.1.11 và cài mới bằng ISO.
+- **Router 0.1.9 đến 0.1.11:** vào tab Thông tin, kiểm tra cập nhật, cài rồi khởi động lại.
+- **Router 0.1.8 trở về trước:** tải ZIP lên trong tab Thông tin, rồi rút điện hoặc khởi động lại máy.
+- Không có tự động cập nhật.
+
 ## Bản Tigr 0.1.11
 
 **ISO `daomaios_0.1.11.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
