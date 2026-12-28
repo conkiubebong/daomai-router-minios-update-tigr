@@ -1,5 +1,16 @@
 # Changelog
 
+## Tigr v0.1.10 - 2026-12-28
+
+**ISO `daomaios_0.1.10.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
+
+- Build lại bằng trình biên dịch DaoMai 0.2.53. Không có tính năng mới.
+- Đã kiểm tra: toàn bộ test, nâng cấp từ 0.1.9 và cài mới bằng ISO.
+- **Router 0.1.9:** vào tab Thông tin, kiểm tra cập nhật, cài rồi khởi động lại.
+- **Router 0.1.8 trở về trước:** tải ZIP lên trong tab Thông tin, rồi rút điện hoặc khởi động lại máy.
+- Còn tồn tại từ trước: RAM của agent tăng nhẹ khi gọi nhiều lần danh sách module và thông tin hệ thống.
+- Không có tự động cập nhật.
+
 ## Tigr v0.1.9 - 2026-12-27
 
 **ISO `daomaios_0.1.9.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**

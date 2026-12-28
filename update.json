@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.9",
-  "released_at": "2026-12-27",
-  "notes": "0.1.9: check for updates and install them from the Info tab, reboot button fixed. Routers on 0.1.8 or older upload this ZIP once, then reboot.",
-  "release_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/tag/v0.1.9",
-  "zip_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.9/daomai-router-tigr-v0.1.9.zip",
-  "zip_sha256": "988a8237df86ebf43cdcc5bfe9af387628f054cb0a9e3e4ca2bfc5959bfe9bb7",
-  "iso_url": "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.9/daomaios_0.1.9.iso",
-  "iso_sha256": "d66e6d74cd9a11b176252e7be5f53d1b2d592cd6fee25868b2797139020a956d",
-  "asset_pattern": "*.zip",
-  "iso_asset_pattern": "*.iso",
-  "iso_sha256_asset_pattern": "*.iso.sha256"
+    "latest":  "0.1.10",
+    "released_at":  "2026-12-28",
+    "notes":  "0.1.10: rebuilt with DaoMai compiler 0.2.53, no new features.",
+    "release_url":  "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/tag/v0.1.10",
+    "zip_url":  "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.10/daomai-router-tigr-v0.1.10.zip",
+    "zip_sha256":  "c8077622a6f29989f067d2aa378bdc2736a39fbd885a13d30c7bc399ac30c36b",
+    "iso_url":  "https://github.com/conkiubebong/daomai-router-minios-update-tigr/releases/download/v0.1.10/daomaios_0.1.10.iso",
+    "iso_sha256":  "5f0fd40dfca7d68bbe1a4119ebb63526abe54421d419757e483463f1b767f3b2",
+    "asset_pattern":  "*.zip",
+    "iso_asset_pattern":  "*.iso",
+    "iso_sha256_asset_pattern":  "*.iso.sha256"
 }
