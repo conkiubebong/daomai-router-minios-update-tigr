@@ -13,6 +13,18 @@ Quy tắc kênh: mã nguồn và log nội bộ nằm ở repo Tigr private; rou
 trỏ tới artifact, checksum và `update.json` công khai trong repo này. Không đưa
 URL checkout private hoặc đường dẫn máy phát triển vào metadata phát hành.
 
+## Bản Tigr 0.1.11
+
+**ISO `daomaios_0.1.11.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
+
+- Sửa: RAM của agent tăng dần mỗi lần gọi danh sách module và thông tin hệ thống. Đo dưới tải, cả hai giờ đứng yên.
+- Cập nhật module `tigr_fs` lên v0.2.7.
+- Build bằng trình biên dịch DaoMai 0.2.54.
+- Đã kiểm tra: toàn bộ test, nâng cấp từ 0.1.10 và cài mới bằng ISO.
+- **Router 0.1.9 và 0.1.10:** vào tab Thông tin, kiểm tra cập nhật, cài rồi khởi động lại.
+- **Router 0.1.8 trở về trước:** tải ZIP lên trong tab Thông tin, rồi rút điện hoặc khởi động lại máy.
+- Không có tự động cập nhật.
+
 ## Bản Tigr 0.1.10
 
 **ISO `daomaios_0.1.10.iso` và ZIP cập nhật có chữ ký. Đã boot thử trong QEMU, chưa thử trên router thật.**
